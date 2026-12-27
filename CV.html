@@ -1,25 +1,56 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marek Krejčík | Životopis PDF</title>
-    <style>
-        body { margin: 0; padding: 0; background: #0b0c15; color: #fff; font-family: sans-serif; display: flex; flex-direction: column; height: 100vh; }
-        header { background: #151621; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
-        h1 { margin: 0; font-size: 1.2rem; color: #ff4655; }
-        .btn { background: #00f0ff; color: #0b0c15; padding: 8px 16px; font-weight: bold; text-decoration: none; border-radius: 4px; }
-        iframe { flex: 1; border: none; width: 100%; height: 100%; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Životopis (PDF) | Marek Krejčík</title>
+  <meta name="description" content="Online náhled a stažení životopisu Bc. Marka Krejčíka ve formátu PDF.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <h1>Marek Krejčík – Životopis (PDF)</h1>
-        <div>
-            <a href="index.html" style="color: #9494a0; text-decoration: none; margin-right: 15px;">&larr; Zpět na web</a>
-            <a href="Marek_Krejcik_CV.pdf" class="btn" download>Stáhnout PDF</a>
-        </div>
-    </header>
-    <iframe src="Marek_Krejcik_CV.pdf"></iframe>
+<body class="cv-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span>Marek Krejčík – CV</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hlavní">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a class="nav-link" href="index.html">&larr; Portfolio</a></li>
+          <li><a class="nav-link" href="software/">Software</a></li>
+          <li class="nav-lang-item">
+            <a class="btn btn-primary" href="Marek_Krejcik_CV.pdf" download>Stáhnout PDF</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cv-main">
+    <h1 class="visually-hidden">Marek Krejčík – Životopis (PDF)</h1>
+    <iframe class="cv-frame" src="Marek_Krejcik_CV.pdf" title="Marek Krejčík – Životopis (PDF)"></iframe>
+  </main>
+
+  <script type="module" src="script.js"></script>
 </body>
 </html>

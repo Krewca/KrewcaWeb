@@ -1,275 +1,591 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-en-url="en.html">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marek Krejčík | Chief Operating Officer & Software Engineer</title>
-    <meta name="description" content="Profesionální portfolio a profesní prezentace - Marek Krejčík. COO/CPO, Head of Esports, Software Engineer a Broadcast Architect.">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&display=swap&subset=latin,latin-ext" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Marek Krejčík | Chief Operating Officer &amp; Software Engineer</title>
+  <meta name="description" content="Osobní portfolio a profesní prezentace – Marek Krejčík. COO/CPO, Head of Esports, Software Engineer a Broadcast Architect.">
+  <link rel="canonical" href="https://krewca.cz/">
+  <link rel="alternate" hreflang="cs" href="https://krewca.cz/">
+  <link rel="alternate" hreflang="en" href="https://krewca.cz/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://krewca.cz/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Marek Krejčík">
+  <meta property="og:title" content="Marek Krejčík | COO &amp; Software Engineer">
+  <meta property="og:description" content="Exekutivní řízení (COO/CPO), vývoj softwaru, herní vývoj a esportová broadcast architektura.">
+  <meta property="og:url" content="https://krewca.cz/">
+  <meta property="og:image" content="https://krewca.cz/assets/images/saunes-preview.webp">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marek Krejčík",
+    "url": "https://krewca.cz/",
+    "jobTitle": "Head of Esports & Production (COO / CPO) & Software Engineer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Vysoké učení technické v Brně, Fakulta informačních technologií"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Brno",
+      "addressCountry": "CZ"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/marek-krejcik/",
+      "https://github.com/Krewca"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link visually-hidden" href="#main-content">Přeskočit na obsah</a>
 
-    <header>
-        <div class="lang-switch">
-            <button class="lang-btn" onclick="setLangAndNavigate('en', 'en.html')">EN / CZ</button>
-        </div>
-        <div class="container">
-            <h1 class="hero-name">Marek <span>Krejčík</span></h1>
-            <div class="hero-subtitle">Exekutivní řízení &nbsp;|&nbsp; Vývoj softwaru &nbsp;|&nbsp; Esportová produkce</div>
-            <div class="typewriter">
-                <span id="typing-text"></span><span class="cursor">|</span>
-            </div>
-            <div class="hero-cta">
-                <a href="Marek_Krejcik_CV.pdf" class="btn-main" target="_blank"><i class="fa-solid fa-file-pdf"></i> Stáhnout CV (PDF)</a>
-                <a href="#contact" class="btn-secondary"><i class="fa-solid fa-paper-plane"></i> Kontakt</a>
-            </div>
-        </div>
-    </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Marek Krejčík – domovská stránka">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span>Marek Krejčík</span>
+      </a>
 
-    <!-- O MNĚ / EXECUTIVE OVERVIEW -->
-    <section id="about">
-        <div class="container">
-            <h2 class="section-title">O mně</h2>
-            <div class="about-box">
-                <p>
-                    Působím jako <b>Operations & Technical Leader</b> s více než 8 lety zkušeností na pomezí exekutivního řízení (COO/CPO), 
-                    softwarového inženýrství, herního vývoje a architektury živého vysílání.
-                </p>
-                <p>
-                    Stál jsem za úspěšným vybudováním a rozvojem česko-slovenské scény League of Legends (rozšíření ERL ligy ze 6 na 20+ stabilních týmů), 
-                    řídil jsem průřezové týmy (až 20+ lidí), vyvíjel vlastního vysílací softwaru v C#, C++ a Pythonu a podílel se na vývoji kritických vojenských 
-                    leteckých systémů (Honeywell Avionics) i na AAA herním vývoji ve studiu MADFINGER Games (titul <i>Gray Zone Warfare</i>).
-                </p>
-                <div class="about-highlights">
-                    <div class="stat-item">
-                        <span class="stat-number">8+</span>
-                        <span class="stat-label">Let Profesní Praxe</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">8000+</span>
-                        <span class="stat-label">Odvysílaných Hodin</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">30+</span>
-                        <span class="stat-label">Zrealizovaných Offline Akcí</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">20+</span>
-                        <span class="stat-label">Lidí v Přímém Vedení</span>
-                    </div>
-                </div>
-            </div>
+      <nav class="site-nav" aria-label="Hlavní">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a class="nav-link" href="#about">O mně</a></li>
+          <li><a class="nav-link" href="#experience">Zkušenosti</a></li>
+          <li><a class="nav-link" href="#skills">Dovednosti</a></li>
+          <li><a class="nav-link" href="software/">Software</a></li>
+          <li><a class="nav-link" href="#contact">Kontakt</a></li>
+          <li class="nav-lang-item">
+            <a class="lang-pill" href="en.html" hreflang="en" lang="en" data-lang-switch="en" aria-label="Switch to English version">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div>
+          <p class="hero-eyebrow">Brno / Ivančice, CZ &nbsp;·&nbsp; krewca.cz</p>
+          <h1 class="hero-name">Marek <span class="accent">Krejčík</span></h1>
+          <div class="hero-role-line" aria-live="off">
+            <span class="role-prefix" aria-hidden="true">&gt;</span>
+            <span
+              id="role-rotator"
+              class="role-text"
+              data-roles='["Head of Esports &amp; Production","Chief Operating Officer (COO / CPO)","Senior Esport Broadcast Technical Designer","Software Engineer (Avionics &amp; Tools)","Engineering &amp; Product Manager (GameDev)"]'
+            >Head of Esports &amp; Production</span>
+          </div>
+          <p class="hero-lead">
+            Exekutivní řízení (COO/CPO), vývoj softwaru a architektura živého vysílání na pomezí esportu, herního vývoje a kritických technologií.
+          </p>
+          <div class="hero-actions">
+            <a href="Marek_Krejcik_CV.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+              </svg>
+              <span>Stáhnout CV (PDF)</span>
+            </a>
+            <a href="software/" class="btn btn-secondary">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>
+              </svg>
+              <span>Software Showcase</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Kontakt</span>
+            </a>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- PROFESNÍ CESTA (CAROUSEL TIMELINE) -->
-    <section id="experience">
-        <div class="container">
-            <h2 class="section-title">Profesní Cesta</h2>
-            
-            <div class="carousel-wrap">
-                <button class="nav-btn nav-prev" id="prevBtn" aria-label="Předchozí"><i class="fa-solid fa-chevron-left"></i></button>
-                
-                <div class="carousel" id="carousel">
-                    <!-- Hitpoint s.r.o. -->
-                    <div class="card">
-                        <div class="card-role">Head of Esports & Production (COO / CPO)</div>
-                        <div class="card-company">Hitpoint s.r.o.</div>
-                        <div class="card-date">06/2017 – Současnost &nbsp;|&nbsp; Brno / Svitavy</div>
-                        <p class="card-desc">Exekutivní řízení (COO/CPO/CTO) a hlavní kontaktní osoba pro vývojářské studio Riot Games v oblasti esportu League of Legends v ČR a SR.</p>
-                        <ul class="card-bullets">
-                            <li>Rozvoj a rozšiřování národní LoL scény ze 6 na 20+ týmů (Mastercard Hitpoint Masters ERL, 2. divize, KIA 3. divize).</li>
-                            <li>Vedení produkčních týmů (~15 lidí při online streamu, ~20 lidí na arénových akcích) napříč 20+ offline akcemi a 8 000+ odvysílanými hodinami.</li>
-                            <li>Programování vlastních grafik, vysílacího overlay softwaru a nástrojů automatizace přenosu.</li>
-                        </ul>
-                    </div>
-
-                    <!-- EksDee s.r.o. -->
-                    <div class="card">
-                        <div class="card-role">Senior Esport Broadcast Technical Designer</div>
-                        <div class="card-company">EksDee s.r.o.</div>
-                        <div class="card-date">10/2021 – Současnost &nbsp;|&nbsp; Brno</div>
-                        <p class="card-desc">Návrh a realizace unikátních technických řešení pro streaming a marketingovou agenturu zaměřenou na streamera Xnapyho.</p>
-                        <ul class="card-bullets">
-                            <li>Technická architektura a realizace streamů pro významné akce: PGL Major 2021 CZ/SK Stream, Prague Champs, Teamfight Tactics CZ/SK Championship, ROG For People, TFT Star Cup a KitKat Dodgeball.</li>
-                        </ul>
-                    </div>
-
-                    <!-- MADFINGER Games a.s. -->
-                    <div class="card">
-                        <div class="card-role">Engineering & Product Manager (GameDev)</div>
-                        <div class="card-company">MADFINGER Games a.s.</div>
-                        <div class="card-date">07/2022 – 07/2023 &nbsp;|&nbsp; Brno</div>
-                        <p class="card-desc">Řízení vývojových a marketingových týmů pro takticky hyperrealistickou PC FPS střílečku Gray Zone Warfare.</p>
-                        <ul class="card-bullets">
-                            <li>Vedení týmů zaměřených na Gameplay, Backend, UI/Animace a Marketing.</li>
-                            <li>Automatizace produktového backlogu a procesů pomocí REST API, Pythonu a Google Apps Scriptu (Node.js).</li>
-                        </ul>
-                    </div>
-
-                    <!-- Honeywell International -->
-                    <div class="card">
-                        <div class="card-role">Software Engineer – Military Avionics</div>
-                        <div class="card-company">Honeywell International</div>
-                        <div class="card-date">02/2021 – 06/2022 &nbsp;|&nbsp; Brno</div>
-                        <p class="card-desc">Vývoj softwaru pro vojenské letectví podléhající podrobným bezpečnostním standardům.</p>
-                        <ul class="card-bullets">
-                            <li>Správa automatizovaných CI/CD pipelin, Docker containerů a správce C/C++ balíčků Conan v prostředí Linux.</li>
-                        </ul>
-                    </div>
-
-                    <!-- MADFINGER Games - Shadowgun -->
-                    <div class="card">
-                        <div class="card-role">Esport Consultant & Broadcast Co-Director</div>
-                        <div class="card-company">MADFINGER Games a.s.</div>
-                        <div class="card-date">07/2018 – 08/2018 &nbsp;|&nbsp; Kolín nad Rýnem, Německo</div>
-                        <p class="card-desc">Návrh a režie pro mobilní akční titul Shadowgun WarGames a The First War Game na veletrhu Gamescom 2018.</p>
-                        <ul class="card-bullets">
-                            <li>Spolunávrh in-game spectator módu pro mobilní esportovou střílečku.</li>
-                            <li>Spolurežie a pozice hlavního observera přenosu na hlavní stage ESL na veletrhu Gamescom 2018.</li>
-                        </ul>
-                    </div>
-
-                    <!-- PLAYzone s.r.o. -->
-                    <div class="card">
-                        <div class="card-role">Esport Broadcast Producer, Observer & Admin</div>
-                        <div class="card-company">PLAYzone s.r.o.</div>
-                        <div class="card-date">10/2015 – 11/2021 &nbsp;|&nbsp; Praha</div>
-                        <p class="card-desc">Produkce živých vysílání pro Mistrovství SR v PC hrách, Prima COOL Finále a MČR v PC hrách 2018–2021.</p>
-                        <ul class="card-bullets">
-                            <li>In-game kamera (Observer) pro LoL, CS:GO a PUBG na 20+ esportových turnajích.</li>
-                            <li>Správa a administrace na 30+ offline esportových akcích.</li>
-                        </ul>
-                    </div>
-
-                    <!-- Riot Games -->
-                    <div class="card">
-                        <div class="card-role">EU LCS Live Action Observer</div>
-                        <div class="card-company">Riot Games</div>
-                        <div class="card-date">02/2018 – 09/2018 &nbsp;|&nbsp; Berlín, Německo</div>
-                        <p class="card-desc">Působení v berlínském studiu Riot Games pro celoevropskou ligu European League Championship Series (EU LCS Spring 2018).</p>
-                        <ul class="card-bullets">
-                            <li>Přímá práce s in-game kamerou na nejvyšší úrovni evropského League of Legends esportu.</li>
-                        </ul>
-                    </div>
-
-                    <!-- ČMSS -->
-                    <div class="card">
-                        <div class="card-role">Sales Representative</div>
-                        <div class="card-company">Českomoravská Stavební Spořitelna a.s.</div>
-                        <div class="card-date">08/2016 – 07/2018 &nbsp;|&nbsp; Ivančice</div>
-                        <p class="card-desc">Klientské poradenství, finanční plánování a péče o klientské portfolio ČMSS.</p>
-                    </div>
-
-                    <!-- Wangl Championship -->
-                    <div class="card">
-                        <div class="card-role">Project Manager</div>
-                        <div class="card-company">Wangl Championship</div>
-                        <div class="card-date">10/2015 – 07/2017 &nbsp;|&nbsp; Ivančice</div>
-                        <p class="card-desc">Organizace lokálních esportových turnajů a technologických komunitních akcí.</p>
-                    </div>
-                </div>
-
-                <button class="nav-btn nav-next" id="nextBtn" aria-label="Další"><i class="fa-solid fa-chevron-right"></i></button>
-            </div>
+    <!-- O MNĚ / EXECUTIVE OVERVIEW -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">01 · Profil</p>
+            <h2 class="section-title">O mně</h2>
+          </div>
         </div>
+
+        <div class="about-panel">
+          <div class="about-copy">
+            <p>
+              Působím jako <strong>Operations &amp; Technical Leader</strong> s více než 8 lety zkušeností na pomezí exekutivního řízení (COO/CPO),
+              softwarového inženýrství, herního vývoje a architektury živého vysílání.
+            </p>
+            <p>
+              Stál jsem za úspěšným vybudováním a rozvojem česko-slovenské scény League of Legends (rozšíření ERL ligy ze 6 na 20+ stabilních týmů),
+              řídil jsem průřezové týmy (až 20+ lidí), vyvíjel vlastní vysílací software v C#, C++ a Pythonu a podílel se na vývoji kritických vojenských
+              leteckých systémů (Honeywell Avionics) i na AAA herním vývoji ve studiu MADFINGER Games (titul <em>Gray Zone Warfare</em>).
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value">8<span class="accent">+</span></span>
+              <span class="stat-label">Let profesní praxe</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">8 000<span class="accent">+</span></span>
+              <span class="stat-label">Odvysílaných hodin</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">30<span class="accent">+</span></span>
+              <span class="stat-label">Offline akcí</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">20<span class="accent">+</span></span>
+              <span class="stat-label">Lidí v přímém vedení</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE SHOWCASE TEASER -->
+    <section id="software-preview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">02 · Software</p>
+            <h2 class="section-title">Vybrané projekty</h2>
+            <p class="section-subtitle">
+              Podstránka krewca.cz/software shromažďuje weby a aplikace, které vznikají ve spolupráci s moderní AI.
+            </p>
+          </div>
+          <a href="software/" class="btn btn-secondary">
+            <span>Prohlédnout vše</span>
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </a>
+        </div>
+
+        <article class="software-spotlight">
+          <a href="software/#saunes" class="spotlight-media" aria-label="Otevřít case study SAUNES v sekci Software">
+            <img
+              src="assets/images/saunes-preview.webp"
+              alt="Náhled webu saunes.eu — severské saunové doplňky a rituální essentials"
+              width="1280"
+              height="800"
+              loading="lazy"
+            >
+          </a>
+          <div class="spotlight-body">
+            <div class="spotlight-meta">
+              <span class="project-index">01 / Featured</span>
+              <span class="status-badge status-live">V produkci · v2</span>
+            </div>
+            <h3 class="spotlight-title">SAUNES <span class="tag-mono">(saunes.eu)</span></h3>
+            <p class="spotlight-desc">
+              Trojjazyčný produktový web a katalog v čistém PHP 8.1+ &amp; MariaDB s vlastním CMS, více-obrázkovou galerií, anonymními cookieless statistikami, přísným GDPR souhlasem a technickým SEO (JSON-LD / GTIN-13).
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-mono">PHP 8.1+</span>
+              <span class="tag tag-mono">MariaDB</span>
+              <span class="tag tag-mono">Custom CMS</span>
+              <span class="tag tag-mono">EN / DE / FI</span>
+            </div>
+            <div class="spotlight-actions">
+              <a href="software/#saunes" class="btn btn-primary">
+                <span>Otevřít showcase</span>
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+              <a href="https://saunes.eu" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+                <span>saunes.eu</span>
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="spotlight-secondary-grid">
+          <article class="spotlight-mini">
+            <a href="software/#tour-de-cards" class="spotlight-mini-media" aria-label="Otevřít case study Tour De Cards">
+              <img
+                src="assets/images/tourdecards-preview.webp"
+                alt="Ilustrační vizuál rozhraní platformy Tour De Cards"
+                width="1280"
+                height="800"
+                loading="lazy"
+              >
+            </a>
+            <div class="spotlight-mini-body">
+              <div class="spotlight-meta">
+                <span class="project-index">02 / Featured</span>
+                <span class="status-badge status-live">Ekosystém · v2.2</span>
+              </div>
+              <h3 class="spotlight-mini-title">Tour De Cards</h3>
+              <p class="spotlight-mini-desc">
+                Kompletní mobilní a produkční ekosystém pro největší sběratelské TCG burzy v ČR – iOS/Android aplikace, Next.js administrace, plánky hal i real-time pódiový kvíz.
+              </p>
+              <div class="tag-list">
+                <span class="tag tag-mono">Expo 53</span>
+                <span class="tag tag-mono">Next.js 15</span>
+                <span class="tag tag-mono">Supabase / RLS</span>
+              </div>
+              <a class="spotlight-mini-link" href="software/#tour-de-cards">
+                <span>Detail projektu</span>
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="spotlight-mini">
+            <a href="software/#vedanta-108" class="spotlight-mini-media" aria-label="Otevřít case study Vedanta 108">
+              <img
+                src="assets/images/vedanta-preview.webp"
+                alt="Ilustrační vizuál systému Vedanta 108"
+                width="1280"
+                height="800"
+                loading="lazy"
+              >
+            </a>
+            <div class="spotlight-mini-body">
+              <div class="spotlight-meta">
+                <span class="project-index">03 / Featured</span>
+                <span class="status-badge status-active">Fáze 1 · Aktivní vývoj</span>
+              </div>
+              <h3 class="spotlight-mini-title">Vedanta 108</h3>
+              <p class="spotlight-mini-desc">
+                Nativní Android pokladna (POS) a aplikace pro řidiče rozvozu s offline frontou, SPAYD QR, ESC/POS tiskem a vlastním PHP/MariaDB API s EET 2.0.
+              </p>
+              <div class="tag-list">
+                <span class="tag tag-mono">Kotlin / Compose</span>
+                <span class="tag tag-mono">PHP 8.2+ API</span>
+                <span class="tag tag-mono">EET 2.0</span>
+              </div>
+              <a class="spotlight-mini-link" href="software/#vedanta-108">
+                <span>Detail projektu</span>
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESNÍ CESTA (ACCESSIBLE CAROUSEL) -->
+    <section id="experience" class="section carousel-section" aria-roledescription="carousel" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">03 · Kariéra</p>
+            <h2 id="experience-heading" class="section-title">Profesní cesta</h2>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" data-direction="previous" aria-label="Předchozí pozice">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" data-direction="next" aria-label="Další pozice">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-track" tabindex="0" role="group" aria-label="Časová osa profesních zkušeností">
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="1 z 9" data-marker-name="1: Hitpoint s.r.o.">
+            <div class="exp-header">
+              <span class="exp-company">Hitpoint s.r.o.</span>
+              <h3 class="exp-role">Head of Esports &amp; Production (COO / CPO)</h3>
+              <span class="exp-date">06/2017 – Současnost · Brno / Svitavy</span>
+            </div>
+            <p class="exp-desc">Exekutivní řízení (COO/CPO/CTO) a hlavní kontaktní osoba pro vývojářské studio Riot Games v oblasti esportu League of Legends v ČR a SR.</p>
+            <ul class="exp-bullets">
+              <li>Rozvoj a rozšiřování národní LoL scény ze 6 na 20+ týmů (Mastercard Hitpoint Masters ERL, 2. divize, KIA 3. divize).</li>
+              <li>Vedení produkčních týmů (~15 lidí při online streamu, ~20 lidí na arénových akcích) napříč 20+ offline akcemi a 8 000+ odvysílanými hodinami.</li>
+              <li>Programování vlastních grafik, vysílacího overlay softwaru a nástrojů automatizace přenosu.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="2 z 9" data-marker-name="2: EksDee s.r.o.">
+            <div class="exp-header">
+              <span class="exp-company">EksDee s.r.o.</span>
+              <h3 class="exp-role">Senior Esport Broadcast Technical Designer</h3>
+              <span class="exp-date">10/2021 – Současnost · Brno</span>
+            </div>
+            <p class="exp-desc">Návrh a realizace unikátních technických řešení pro streaming a marketingovou agenturu zaměřenou na streamera Xnapyho.</p>
+            <ul class="exp-bullets">
+              <li>Technická architektura a realizace streamů pro významné akce: PGL Major 2021 CZ/SK Stream, Prague Champs, Teamfight Tactics CZ/SK Championship, ROG For People, TFT Star Cup a KitKat Dodgeball.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="3 z 9" data-marker-name="3: MADFINGER Games (Gray Zone Warfare)">
+            <div class="exp-header">
+              <span class="exp-company">MADFINGER Games a.s.</span>
+              <h3 class="exp-role">Engineering &amp; Product Manager (GameDev)</h3>
+              <span class="exp-date">07/2022 – 07/2023 · Brno</span>
+            </div>
+            <p class="exp-desc">Řízení vývojových a marketingových týmů pro takticky hyperrealistickou PC FPS střílečku Gray Zone Warfare.</p>
+            <ul class="exp-bullets">
+              <li>Vedení týmů zaměřených na Gameplay, Backend, UI/Animace a Marketing.</li>
+              <li>Automatizace produktového backlogu a procesů pomocí REST API, Pythonu a Google Apps Scriptu (Node.js).</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="4 z 9" data-marker-name="4: Honeywell International">
+            <div class="exp-header">
+              <span class="exp-company">Honeywell International</span>
+              <h3 class="exp-role">Software Engineer – Military Avionics</h3>
+              <span class="exp-date">02/2021 – 06/2022 · Brno</span>
+            </div>
+            <p class="exp-desc">Vývoj softwaru pro vojenské letectví podléhající přísným bezpečnostním standardům.</p>
+            <ul class="exp-bullets">
+              <li>Správa automatizovaných CI/CD pipelin, Docker containerů a správce C/C++ balíčků Conan v prostředí Linux.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="5 z 9" data-marker-name="5: MADFINGER Games (Gamescom 2018)">
+            <div class="exp-header">
+              <span class="exp-company">MADFINGER Games a.s.</span>
+              <h3 class="exp-role">Esport Consultant &amp; Broadcast Co-Director</h3>
+              <span class="exp-date">07/2018 – 08/2018 · Kolín nad Rýnem, DE</span>
+            </div>
+            <p class="exp-desc">Návrh a režie pro mobilní akční titul Shadowgun WarGames a The First War Game na veletrhu Gamescom 2018.</p>
+            <ul class="exp-bullets">
+              <li>Spolunávrh in-game spectator módu pro mobilní esportovou střílečku.</li>
+              <li>Spolurežie a pozice hlavního observera přenosu na hlavní stage ESL na veletrhu Gamescom 2018.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="6 z 9" data-marker-name="6: PLAYzone s.r.o.">
+            <div class="exp-header">
+              <span class="exp-company">PLAYzone s.r.o.</span>
+              <h3 class="exp-role">Esport Broadcast Producer, Observer &amp; Admin</h3>
+              <span class="exp-date">10/2015 – 11/2021 · Praha</span>
+            </div>
+            <p class="exp-desc">Produkce živých vysílání pro Mistrovství SR v PC hrách, Prima COOL Finále a MČR v PC hrách 2018–2021.</p>
+            <ul class="exp-bullets">
+              <li>In-game kamera (Observer) pro LoL, CS:GO a PUBG na 20+ esportových turnajích.</li>
+              <li>Správa a administrace na 30+ offline esportových akcích.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="7 z 9" data-marker-name="7: Riot Games">
+            <div class="exp-header">
+              <span class="exp-company">Riot Games</span>
+              <h3 class="exp-role">EU LCS Live Action Observer</h3>
+              <span class="exp-date">02/2018 – 09/2018 · Berlín, DE</span>
+            </div>
+            <p class="exp-desc">Působení v berlínském studiu Riot Games pro celoevropskou ligu European League Championship Series (EU LCS Spring 2018).</p>
+            <ul class="exp-bullets">
+              <li>Přímá práce s in-game kamerou na nejvyšší úrovni evropského League of Legends esportu.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="8 z 9" data-marker-name="8: ČMSS">
+            <div class="exp-header">
+              <span class="exp-company">Českomoravská Stavební Spořitelna a.s.</span>
+              <h3 class="exp-role">Sales Representative</h3>
+              <span class="exp-date">08/2016 – 07/2018 · Ivančice</span>
+            </div>
+            <p class="exp-desc">Klientské poradenství, finanční plánování a péče o klientské portfolio ČMSS.</p>
+          </article>
+
+          <article class="exp-card" role="group" aria-roledescription="slide" aria-label="9 z 9" data-marker-name="9: Wangl Championship">
+            <div class="exp-header">
+              <span class="exp-company">Wangl Championship</span>
+              <h3 class="exp-role">Project Manager</h3>
+              <span class="exp-date">10/2015 – 07/2017 · Ivančice</span>
+            </div>
+            <p class="exp-desc">Organizace lokálních esportových turnajů a technologických komunitních akcí.</p>
+          </article>
+        </div>
+
+        <p class="visually-hidden" role="status" aria-live="polite"></p>
+        <nav class="carousel-markers" aria-label="Vybrat pozici v časové ose"></nav>
+      </div>
     </section>
 
     <!-- TECH STACK & DOVEDNOSTI -->
-    <section id="skills">
-        <div class="container">
-            <h2 class="section-title">Tech Stack & Dovednosti</h2>
-            <div class="skills-grid">
-                <div class="skill-box">
-                    <div class="skill-cat">Executive & Operations</div>
-                    <span class="tag">Operations Management (COO/CPO)</span>
-                    <span class="tag">Strategic Planning</span>
-                    <span class="tag">Cross-Functional Leadership (15-20+ lidí)</span>
-                    <span class="tag">Budgeting & Business Dev</span>
-                    <span class="tag">Riot Games & ESL Partnership</span>
-                    <span class="tag">Onboarding & HR</span>
-                </div>
-                <div class="skill-box">
-                    <div class="skill-cat">Software & DevOps</div>
-                    <span class="tag">Python</span>
-                    <span class="tag">C / C++</span>
-                    <span class="tag">C# (.NET / Unity)</span>
-                    <span class="tag">JavaScript (Node.js)</span>
-                    <span class="tag">SQL (MySQL)</span>
-                    <span class="tag">Docker</span>
-                    <span class="tag">CI/CD Pipelines</span>
-                    <span class="tag">Conan</span>
-                    <span class="tag">Git & Linux/Bash</span>
-                    <span class="tag">Google Apps Script</span>
-                    <span class="tag">REST APIs</span>
-                </div>
-                <div class="skill-box">
-                    <div class="skill-cat">Product & GameDev</div>
-                    <span class="tag">Product Backlog Management</span>
-                    <span class="tag">Agile / Scrum</span>
-                    <span class="tag">Cross-Department Management</span>
-                    <span class="tag">Gameplay & Backend Coordination</span>
-                    <span class="tag">Automation Architecture</span>
-                </div>
-                <div class="skill-box">
-                    <div class="skill-cat">Esports & Broadcast Tech</div>
-                    <span class="tag">Live Event Broadcast Engineering</span>
-                    <span class="tag">vMix Production</span>
-                    <span class="tag">Overlay Software Dev</span>
-                    <span class="tag">In-Game Camera Observation</span>
-                    <span class="tag">30+ Zrealizovaných Offline Akcí</span>
-                </div>
-            </div>
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">04 · Kompetence</p>
+            <h2 class="section-title">Tech Stack &amp; Dovednosti</h2>
+          </div>
         </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-cat">Executive &amp; Operations</h3>
+            <div class="tag-list">
+              <span class="tag">Operations Management (COO/CPO)</span>
+              <span class="tag">Strategic Planning</span>
+              <span class="tag">Cross-Functional Leadership (15–20+ lidí)</span>
+              <span class="tag">Budgeting &amp; Business Dev</span>
+              <span class="tag">Riot Games &amp; ESL Partnership</span>
+              <span class="tag">Onboarding &amp; HR</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-cat">Software &amp; DevOps</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">C / C++</span>
+              <span class="tag">C# (.NET / Unity)</span>
+              <span class="tag">JavaScript (Node.js)</span>
+              <span class="tag">SQL (MySQL)</span>
+              <span class="tag">Docker</span>
+              <span class="tag">CI/CD Pipelines</span>
+              <span class="tag">Conan</span>
+              <span class="tag">Git &amp; Linux/Bash</span>
+              <span class="tag">Google Apps Script</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-cat">Product &amp; GameDev</h3>
+            <div class="tag-list">
+              <span class="tag">Product Backlog Management</span>
+              <span class="tag">Agile / Scrum</span>
+              <span class="tag">Cross-Department Management</span>
+              <span class="tag">Gameplay &amp; Backend Coordination</span>
+              <span class="tag">Automation Architecture</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-cat">Esports &amp; Broadcast Tech</h3>
+            <div class="tag-list">
+              <span class="tag">Live Event Broadcast Engineering</span>
+              <span class="tag">vMix Production</span>
+              <span class="tag">Overlay Software Dev</span>
+              <span class="tag">In-Game Camera Observation</span>
+              <span class="tag">30+ zrealizovaných offline akcí</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- VZDĚLÁNÍ -->
-    <section id="education">
-        <div class="container">
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">05 · Studium</p>
             <h2 class="section-title">Vzdělání</h2>
-            <div class="edu-grid">
-                <div class="edu-card">
-                    <div class="edu-degree">Bakalářský titul (Bc.) v oboru Informační technologie</div>
-                    <div class="edu-school">VUT FIT – Fakulta informačních technologií v Brně</div>
-                    <div class="edu-date">09/2014 – 07/2020</div>
-                    <p class="edu-desc">
-                        <b>Bakalářská práce:</b> <i>"Generování informační grafiky pro živé vysílání"</i> – Vývoj automatizovaného systému pro generování a vykreslování reálné grafiky do živého videa. 
-                        (<a href="https://www.fit.vut.cz/study/thesis/23176/.cs?year=2019&type=BP" target="_blank" style="color: var(--cyan); text-decoration: underline;">Odkaz na práci</a>)
-                    </p>
-                </div>
-                <div class="edu-card">
-                    <div class="edu-degree">Gymnázium s maturitní zkouškou</div>
-                    <div class="edu-school">Gymnázium Jana Blahoslava v Ivančicích</div>
-                    <div class="edu-date">09/2006 – 05/2014</div>
-                    <p class="edu-desc">Všeobecné gymnaziální vzdělání zakončené maturitní zkouškou.</p>
-                </div>
-            </div>
+          </div>
         </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <h3 class="edu-degree">Bakalářský titul (Bc.) v oboru Informační technologie</h3>
+            <p class="edu-school">VUT FIT – Fakulta informačních technologií v Brně</p>
+            <p class="edu-date">09/2014 – 07/2020</p>
+            <p class="edu-desc">
+              <strong>Bakalářská práce:</strong> <em>„Generování informační grafiky pro živé vysílání“</em> – vývoj automatizovaného systému pro generování a vykreslování grafiky v reálném čase do živého videa.
+              <a class="text-link" href="https://www.fit.vut.cz/study/thesis/23176/.cs?year=2019&amp;type=BP" target="_blank" rel="noopener noreferrer">Odkaz na práci</a>
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <h3 class="edu-degree">Gymnázium s maturitní zkouškou</h3>
+            <p class="edu-school">Gymnázium Jana Blahoslava v Ivančicích</p>
+            <p class="edu-date">09/2006 – 05/2014</p>
+            <p class="edu-desc">Všeobecné gymnaziální vzdělání zakončené maturitní zkouškou.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- KONTAKT -->
-    <section id="contact">
-        <div class="container contact-cta">
-            <h2 class="section-title">Kontakt & CV</h2>
-            <p>Brno / Ivančice, Česká republika &nbsp;|&nbsp; +420 608 665 554 &nbsp;|&nbsp; krewca@gmail.com</p>
-            <div class="btn-group">
-                <a href="Marek_Krejcik_CV.pdf" class="btn-main" target="_blank"><i class="fa-solid fa-download"></i> Stáhnout Životopis (PDF)</a>
-                <a href="https://www.linkedin.com/in/marek-krejcik/" class="btn-secondary" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn Profil</a>
-                <a href="mailto:krewca@gmail.com" class="btn-secondary"><i class="fa-solid fa-envelope"></i> Napsat Email</a>
-            </div>
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="section-eyebrow">06 · Spojení</p>
+            <h2 class="section-title">Kontakt &amp; CV</h2>
+          </div>
+          <div class="contact-details">
+            <span>Brno / Ivančice, Česká republika</span>
+            <a class="text-link" href="tel:+420608665554">+420 608 665 554</a>
+            <a class="text-link" href="mailto:krewca@gmail.com">krewca@gmail.com</a>
+          </div>
+          <div class="contact-actions">
+            <a href="Marek_Krejcik_CV.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+              </svg>
+              <span>Stáhnout životopis (PDF)</span>
+            </a>
+            <a href="https://www.linkedin.com/in/marek-krejcik/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              <span>LinkedIn profil</span>
+            </a>
+            <a href="mailto:krewca@gmail.com" class="btn btn-ghost">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              <span>Napsat e-mail</span>
+            </a>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <footer>
-        &copy; 2026 Marek Krejčík. Při tvorbě tohoto webu byla použita AI.
-    </footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Marek Krejčík. Při tvorbě tohoto webu byla použita AI.</p>
+      <div class="footer-links">
+        <a href="software/">Software</a>
+        <a href="CV.html">CV prohlížeč</a>
+        <a href="https://github.com/Krewca" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/marek-krejcik/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

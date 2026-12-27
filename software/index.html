@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="cs" data-en-url="en/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Software &amp; Projekty | Marek Krejčík</title>
+  <meta name="description" content="Showcase vybraných softwarových projektů Marka Krejčíka: SAUNES (saunes.eu), Tour De Cards (iOS/Android + Next.js) a Vedanta 108 (Android POS &amp; EET 2.0).">
+  <link rel="canonical" href="https://krewca.cz/software/">
+  <link rel="alternate" hreflang="cs" href="https://krewca.cz/software/">
+  <link rel="alternate" hreflang="en" href="https://krewca.cz/software/en/">
+  <link rel="alternate" hreflang="x-default" href="https://krewca.cz/software/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Marek Krejčík">
+  <meta property="og:title" content="Software &amp; Projekty | Marek Krejčík">
+  <meta property="og:description" content="Vybrané webové, mobilní a produkční projekty: SAUNES (saunes.eu), Tour De Cards (v2.2) a Vedanta 108 (Android POS &amp; EET 2.0).">
+  <meta property="og:url" content="https://krewca.cz/software/">
+  <meta property="og:image" content="https://krewca.cz/assets/images/saunes-preview.webp">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Software & Projekty | Marek Krejčík",
+    "url": "https://krewca.cz/software/",
+    "inLanguage": "cs",
+    "description": "Showcase vybraných webových, mobilních a backendových projektů vznikajících ve spolupráci s moderní AI.",
+    "author": {
+      "@type": "Person",
+      "name": "Marek Krejčík",
+      "url": "https://krewca.cz/"
+    },
+    "hasPart": [
+      {
+        "@type": "WebSite",
+        "name": "SAUNES",
+        "url": "https://saunes.eu"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Tour De Cards",
+        "applicationCategory": "EventApplication",
+        "operatingSystem": "iOS, Android, Web"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Vedanta 108",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, Web API"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-content">Přeskočit na obsah</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Marek Krejčík – domovská stránka">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span>Marek Krejčík</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hlavní">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a class="nav-link" href="../#about">O mně</a></li>
+          <li><a class="nav-link" href="../#experience">Zkušenosti</a></li>
+          <li><a class="nav-link" href="../#skills">Dovednosti</a></li>
+          <li><a class="nav-link" href="./" aria-current="page">Software</a></li>
+          <li><a class="nav-link" href="../#contact">Kontakt</a></li>
+          <li class="nav-lang-item">
+            <a class="lang-pill" href="en/" hreflang="en" lang="en" data-lang-switch="en" aria-label="Switch to English version">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- SHOWCASE HERO -->
+    <section class="showcase-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Drobečková navigace">
+          <a href="../">krewca.cz</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Software</span>
+        </nav>
+        <p class="section-eyebrow">Software Showcase</p>
+        <h1>Vybrané softwarové <span class="accent">projekty</span></h1>
+        <p class="showcase-intro">
+          Přehled webů, mobilních aplikací a provozních platforem, které společně navrhujeme a vyvíjíme pomocí moderních technologií a AI.
+        </p>
+
+        <nav class="showcase-jump-nav" aria-label="Rychlý skok na projekt">
+          <a class="jump-pill" href="#saunes">01 SAUNES</a>
+          <a class="jump-pill" href="#tour-de-cards">02 Tour De Cards</a>
+          <a class="jump-pill" href="#vedanta-108">03 Vedanta 108</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- PROJECTS STACK -->
+    <section class="section">
+      <div class="container projects-stack">
+
+        <!-- 01 SAUNES -->
+        <article id="saunes" class="project-featured">
+          <div class="project-featured-grid">
+            <div class="preview-column">
+              <div class="browser-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-url">saunes.eu</div>
+                </div>
+                <div class="browser-viewport">
+                  <img
+                    src="../assets/images/saunes-preview.webp"
+                    alt="Úvodní stránka webu saunes.eu s nordickou tmavou estetikou a kolekcí saunových doplňků"
+                    width="1280"
+                    height="800"
+                    fetchpriority="high"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span class="project-index">01 / Featured</span>
+                <span class="status-badge status-live">V produkci · v2</span>
+              </div>
+
+              <div>
+                <h2 class="project-title">SAUNES</h2>
+                <p class="project-tagline">Nordic Sauna Accessories &amp; Ritual Essentials</p>
+              </div>
+
+              <p class="project-desc">
+                Kompletní trojjazyčná webová prezentace a produktový katalog pro severskou značku saunových doplňků – od textilií z merino vlny a vaflové bavlny přes přírodní péči o tělo až po bylinné čaje a botanickou kosmetiku.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Čisté PHP 8.1+ &amp; MariaDB bez závislostí</h3>
+                  <p class="highlight-desc">Server-side rendering bez těžkých frameworků a Composer balíčků, lokálně hostované fonty (TT Firs Neue, Inter) a minimální provozní režie.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Vlastní CMS &amp; produktový katalog</h3>
+                  <p class="highlight-desc">Správa produktů, barevných variant, stavů (Visible / Featured / Coming Soon), duplikace položek, více-obrázková galerie s lightboxem a EN/DE/FI překlady bez zásahu do kódu.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Trojjazyčná lokalizace &amp; technické SEO</h3>
+                  <p class="highlight-desc">Automatické směrování podle jazyka prohlížeče (/en/, /de/, /fi/), dynamický sitemap.xml a robots.txt, hreflang i JSON-LD (Organization, WebSite, Product s gtin13).</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Privacy-first analytika &amp; GDPR</h3>
+                  <p class="highlight-desc">Přísná EU/DE cookie lišta blokující analytiku před souhlasem, doplněná o anonymní serverové statistiky bez cookies a bez ukládání IP adres.</p>
+                </div>
+              </div>
+
+              <div class="tag-list" aria-label="Použité technologie">
+                <span class="tag tag-mono">PHP 8.1+</span>
+                <span class="tag tag-mono">MariaDB</span>
+                <span class="tag tag-mono">HTML5 / CSS3</span>
+                <span class="tag tag-mono">Vanilla JS</span>
+                <span class="tag tag-mono">Custom CMS</span>
+                <span class="tag tag-mono">i18n (EN/DE/FI)</span>
+                <span class="tag tag-mono">JSON-LD / GTIN-13</span>
+                <span class="tag tag-mono">Cookieless Stats</span>
+                <span class="tag tag-mono">GDPR Consent Mode</span>
+              </div>
+
+              <div class="project-footer-actions">
+                <a href="https://saunes.eu" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <span>Navštívit saunes.eu</span>
+                  <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M8 7h9v9"/>
+                  </svg>
+                </a>
+                <span class="project-meta-note">EN / DE / FI &nbsp;·&nbsp; v2 (12/2026)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 TOUR DE CARDS -->
+        <article id="tour-de-cards" class="project-featured project-featured--reverse">
+          <div class="project-featured-grid">
+            <div class="preview-column">
+              <div class="browser-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-url">iOS · Android · Web Admin · Stage Quiz</div>
+                </div>
+                <div class="browser-viewport">
+                  <img
+                    class="object-center"
+                    src="../assets/images/tourdecards-preview.webp"
+                    alt="Ilustrační vizuál rozhraní platformy Tour De Cards — plánek výstavní haly, živý pódiový kvíz a QR vstupenka"
+                    width="1280"
+                    height="800"
+                    loading="lazy"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span class="project-index">02 / Featured</span>
+                <span class="status-badge status-live">Ekosystém · v2.2</span>
+              </div>
+
+              <div>
+                <h2 class="project-title">Tour De Cards</h2>
+                <p class="project-tagline">Mobilní &amp; produkční platforma pro sběratelské TCG burzy</p>
+              </div>
+
+              <p class="project-desc">
+                Kompletní softwarový ekosystém pro největší sběratelskou burzu Pokémon a TCG karet v ČR (Ostrava, Olomouc, Brno) – propojuje mobilní aplikaci pro návštěvníky a stánkaře, webovou administraci pro organizační tým a pódiový kvíz v reálném čase.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Multiplatformní mobilní aplikace (iOS &amp; Android)</h3>
+                  <p class="highlight-desc">TypeScript monorepo (Turborepo + pnpm), React Native / Expo SDK 53 s offline-first perzistencí (MMKV), tmavým režimem, QR skenerem, push notifikacemi a automatickou kompresí fotek stánků.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Webová administrace &amp; správa akcí</h3>
+                  <p class="highlight-desc">Next.js 15 / React 19 produkční panel (Docker-ready) s vícelokálním zoomovatelným plánkem haly, moderovaným chatem pro stánkaře, soutěžemi s QR ekosystémem, tombolou, klonováním akcí, CSV exporty a audit logem.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Real-time pódiový kvíz &amp; škálování</h3>
+                  <p class="highlight-desc">Synchronizovaný kvíz (pult moderátora + pódiová projekce), server-side anti-cheat bodování na milisekundy (správné odpovědi nikdy neodchází na klienty) a optimalizovaná Realtime distribuce bez polling smyček.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Bezpečnostní architektura &amp; RBAC</h3>
+                  <p class="highlight-desc">5úrovňové řízení rolí od administrátora po návštěvníka, PKCE OAuth přihlašování (Google / Discord) a Zero-Trust Row-Level Security (RLS) v PostgreSQL ověřované automatizovaným auditem.</p>
+                </div>
+              </div>
+
+              <div class="tag-list" aria-label="Použité technologie">
+                <span class="tag tag-mono">TypeScript</span>
+                <span class="tag tag-mono">Turborepo</span>
+                <span class="tag tag-mono">React Native / Expo 53</span>
+                <span class="tag tag-mono">Next.js 15</span>
+                <span class="tag tag-mono">React 19</span>
+                <span class="tag tag-mono">PostgreSQL / Supabase</span>
+                <span class="tag tag-mono">Deno Edge Functions</span>
+                <span class="tag tag-mono">MMKV Offline</span>
+                <span class="tag tag-mono">Tailwind / NativeWind</span>
+                <span class="tag tag-mono">Docker</span>
+              </div>
+
+              <div class="project-footer-actions">
+                <a href="https://tourdecards.cz" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                  <span>Web akce tourdecards.cz</span>
+                  <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M8 7h9v9"/>
+                  </svg>
+                </a>
+                <span class="project-meta-note">iOS · Android · Web Admin · Stage Quiz</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 VEDANTA 108 -->
+        <article id="vedanta-108" class="project-featured">
+          <div class="project-featured-grid">
+            <div class="preview-column">
+              <div class="browser-frame">
+                <div class="browser-bar" aria-hidden="true">
+                  <div class="browser-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="browser-url">Android POS · Rozvoz · EET 2.0</div>
+                </div>
+                <div class="browser-viewport">
+                  <img
+                    class="object-center"
+                    src="../assets/images/vedanta-preview.webp"
+                    alt="Ilustrační vizuál rozhraní systému Vedanta 108 — vegetariánská pokladna s QR platbou a mapa rozvozové trasy"
+                    width="1280"
+                    height="800"
+                    loading="lazy"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span class="project-index">03 / Featured</span>
+                <span class="status-badge status-active">Fáze 1 · Aktivní vývoj</span>
+              </div>
+
+              <div>
+                <h2 class="project-title">Vedanta 108</h2>
+                <p class="project-tagline">Pokladna (POS), rozvoz &amp; EET 2.0 pro gastronomii</p>
+              </div>
+
+              <p class="project-desc">
+                Modulární monorepo pro digitalizaci provozu vegetariánské restaurace Vedanta 108 (Svitavsko). Fáze 1 spojuje nativní Android aplikaci pro pokladnu i řidiče rozvozu s lehkým PHP/MariaDB REST API a centrálním napojením na EET 2.0.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Pokladna pro jídelnu (Kotlin + Jetpack Compose)</h3>
+                  <p class="highlight-desc">Adaptivní Material 3 rozhraní (tablet split-screen / mobil), dlaždice jídel a vlastní položky, slevy, lokální SPAYD 1.0 QR platby, ESC/POS tisk účtenek (Bluetooth i LAN), storno a denní uzávěrka.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Aplikace pro řidiče rozvozu</h3>
+                  <p class="highlight-desc">Seskupování zastávek podle firmy/adresy, vlastní řazení trasy řidičem, rychlá navigace (Mapy.cz / Google Maps), změna způsobu platby na místě (hotově / QR / faktura) a jednorázové GPS potvrzení doručení.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Offline-first spolehlivost &amp; Demo režim</h3>
+                  <p class="highlight-desc">Lokální Room DB + WorkManager synchronizační fronta s idempotencí, přesným časem tržby a hlídačem 48h zákonného limitu, plus plnohodnotný Demo režim bez potřeby serveru.</p>
+                </div>
+                <div class="highlight-item">
+                  <h3 class="highlight-title">Lehké REST API &amp; EET 2.0 (v4)</h3>
+                  <p class="highlight-desc">Čisté PHP 8.2+ / MariaDB API popsané přes OpenAPI 3.1, centrální SOAP / XML-DSig EET 2.0 klient s automatickým dosíláním na pozadí, párování zařízení a verzované SQL migrace připravené pro další fáze.</p>
+                </div>
+              </div>
+
+              <div class="tag-list" aria-label="Použité technologie">
+                <span class="tag tag-mono">Kotlin</span>
+                <span class="tag tag-mono">Jetpack Compose</span>
+                <span class="tag tag-mono">Material 3</span>
+                <span class="tag tag-mono">Room DB / WorkManager</span>
+                <span class="tag tag-mono">ESC/POS</span>
+                <span class="tag tag-mono">SPAYD 1.0 QR</span>
+                <span class="tag tag-mono">PHP 8.2+</span>
+                <span class="tag tag-mono">MariaDB</span>
+                <span class="tag tag-mono">EET 2.0 / XML-DSig</span>
+                <span class="tag tag-mono">OpenAPI 3.1</span>
+              </div>
+
+              <div class="project-footer-actions">
+                <span class="project-meta-note">Další fáze: veřejný web · týdenní jídelníčky · zákaznická správa &amp; fakturace</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- COLLABORATION CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="section-eyebrow">Spolupráce</p>
+            <h2 class="section-title">Chcete probrat projekt?</h2>
+          </div>
+          <p class="section-subtitle">
+            Ozvěte se e-mailem nebo přes LinkedIn, případně si prohlédněte kompletní profesní profil a životopis.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:krewca@gmail.com" class="btn btn-primary">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              <span>Napsat e-mail</span>
+            </a>
+            <a href="../" class="btn btn-secondary">
+              <span>&larr; Zpět na portfolio</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Marek Krejčík. Při tvorbě tohoto webu byla použita AI.</p>
+      <div class="footer-links">
+        <a href="../">Portfolio</a>
+        <a href="../CV.html">CV prohlížeč</a>
+        <a href="https://github.com/Krewca" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/marek-krejcik/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>
