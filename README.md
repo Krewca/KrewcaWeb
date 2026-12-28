@@ -8,9 +8,9 @@ Osobní webová prezentace, profesní portfolio a showcase vybraných softwarov�
 
 - **Executive Overview (`/`, `/en.html`)**: Přehled 8+ let praxe na pomezí exekutivního řízení (COO/CPO), softwarového inženýrství, herního vývoje a esportové produkce s klíčovými metrikami (*8+ let praxe*, *8 000+ odvysílaných hodin*, *30+ offline akcí*, *20+ lidí v přímém vedení*).
 - **Software Showcase (`/software/`, `/software/en/`)**: Příběhy projektů, které navrhuji a vyvíjím od první myšlenky až po nasazení (technické detaily a architektura jsou přístupné v rozklikávacím detailu `<details>` u každého projektu):
-  1. **SAUNES (`saunes.eu`)** – *V produkci*: mezinárodní digitální domov (EN / DE / FI) pro severskou značku saunových textilií, čajů, kosmetiky a rituálních doplňků.
-  2. **Tour De Cards** – *V provozu*: digitální průvodce pro největší sběratelské Pokémon & TCG burzy v ČR (mobilní aplikace pro návštěvníky a stánkaře, webové zázemí pro pořadatele a živý pódiový kvíz).
-  3. **Vedanta 108** – *Aktivní vývoj*: moderní provozní zázemí pro vegetariánskou restauraci a rozvoz na Svitavsku (Android pokladna, aplikace pro řidiče rozvozu a backend s EET integrací).
+  1. **SAUNES (`saunes.eu`)** – *V provozu*: mezinárodní digitální domov (EN / DE / FI) pro severskou značku saunových textilií, čajů, kosmetiky a rituálních doplňků.
+  2. **Tour De Cards** – *Ve vývoji*: digitální průvodce pro největší sběratelské Pokémon & TCG burzy v ČR (mobilní aplikace pro návštěvníky a stánkaře, webové zázemí pro pořadatele a živý pódiový kvíz).
+  3. **Vedanta 108** – *Aktivní vývoj*: moderní provozní zázemí pro vegetariánskou restauraci a rozvoz na Svitavsku (Android pokladna, aplikace pro řidiče rozvozu a backend s přípravou na EET).
 - **Profesní cesta**: Přístupný karusel (`scroll-snap`, klávesnicová a dotyková navigace, dynamické markery a polite live region) pokrývající 9 rolí včetně Hitpoint, EksDee, MADFINGER Games, Honeywell, PLAYzone a Riot Games.
 - **Tech Stack & Dovednosti**: 4 přehledné kategorie – *Executive & Operations*, *Software & DevOps*, *Product & GameDev* a *Esports & Broadcast Tech*.
 - **Vzdělání**: Bakalářské studium na VUT FIT v Brně (včetně odkazu na bakalářskou práci pro automatizované generování živé grafiky) a Gymnázium Jana Blahoslava v Ivančicích.
