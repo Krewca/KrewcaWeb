@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="refresh" content="2; url=/">
+  <title>404 – Stránka nenalezena | Marek Krejčík</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="section" style="flex: 1; display: grid; place-items: center;">
+    <div class="container">
+      <div class="contact-card" style="max-inline-size: 620px; margin-inline: auto;">
+        <p class="section-eyebrow">Chyba 404 · Page Not Found</p>
+        <h1 class="section-title">Stránka nenalezena</h1>
+        <p class="section-subtitle" style="margin-block-start: 0;">
+          Požadovaná adresa neexistuje nebo byla přesunuta. Za okamžik vás automaticky přesměruji na hlavní stránku.
+        </p>
+        <div class="contact-actions">
+          <a href="/" class="btn btn-primary">Přejít na hlavní stránku</a>
+          <a href="/software/" class="btn btn-secondary">Software</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    window.setTimeout(function () {
+      window.location.replace('/');
+    }, 2000);
+  </script>
+</body>
+</html>
